@@ -124,3 +124,4 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .section .wrap > .kicker + .page-title { margin-top: -28px; }
 .releases--shelf { grid-template-columns: repeat(auto-fill, minmax(180px, 240px)); }
 .release__sub { margin: 0; font-size: 15px; font-style: italic; color: var(--ink-soft); }
+.page-title__mark { display: block; height: 120px; width: auto; margin-left: -8px; }  /* the SVG has 24 units of padding */
